@@ -1,24 +1,24 @@
 self.__BUILD_MANIFEST = {
   "/": [
-    "static/chunks/235c912a68403d79.js"
+    "static/chunks/37915abedbe4d53b.js"
   ],
   "/_error": [
-    "static/chunks/fd8a5906c63152cb.js"
+    "static/chunks/f689afe1afc7395e.js"
   ],
   "/compliance": [
-    "static/chunks/1f0fddfd743190ef.js"
+    "static/chunks/26264717f2cf0199.js"
   ],
   "/iac": [
-    "static/chunks/c25f010bcc34dba6.js"
+    "static/chunks/83204e27a958e7f1.js"
   ],
   "/projects": [
-    "static/chunks/db7873ec4900fba1.js"
+    "static/chunks/69af4c195258985a.js"
   ],
   "/projects/[id]": [
-    "static/chunks/0445cd07e8fafa84.js"
+    "static/chunks/d0f0878bab87dcfc.js"
   ],
   "/uar": [
-    "static/chunks/71f34e1d56ae0586.js"
+    "static/chunks/44c5151636bee93f.js"
   ],
   "__rewrites": {
     "afterFiles": [],
