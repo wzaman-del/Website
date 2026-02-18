@@ -1,0 +1,12 @@
+:root {
+  --bg: #f7fafc;
+  --text: #1a202c;
+  --accent: #2563eb;
+}
+html,body,#root{height:100%}
+body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--text)}
+.container{max-width:900px;margin:48px auto;padding:0 16px}
+h1{color:var(--accent)}
+nav ul{list-style:none;padding-left:0}
+nav li{margin:8px 0}
+pre{background:#fff;padding:12px;border-radius:6px;overflow:auto}

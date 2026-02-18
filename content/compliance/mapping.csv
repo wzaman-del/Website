@@ -1,0 +1,5 @@
+FedRAMP_Control,NIST_Control,CIS_Control,Notes,Evidence
+AC-2,AC-2,"CIS Control 16","Account management mapping","IAM reports, access recertification"
+SC-7,SC-7,"CIS Control 13","Boundary protection mapping","Firewall rules, segmentation diagrams"
+CM-2,CM-2,"CIS Controls 4/5","Configuration baseline","Hardened images, configuration records"
+AU-2/AU-6,AU-2/AU-6,"CIS Control 6","Logging & monitoring","Centralized logs, retention policy"
