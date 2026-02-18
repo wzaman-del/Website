@@ -1,0 +1,1 @@
+{"pageProps":{"id":"sample-iac","readme":"# Sample IaC\r\n\r\nThis folder contains a harmless `null_resource` Terraform example for demonstration.\r\n\r\nRun:\r\n\r\n```bash\r\ncd projects/sample-iac\r\nterraform init\r\nterraform apply -auto-approve\r\n```\r\n","files":["main.tf","README.md"]},"__N_SSG":true}

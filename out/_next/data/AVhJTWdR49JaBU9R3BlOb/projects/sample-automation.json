@@ -1,0 +1,1 @@
+{"pageProps":{"id":"sample-automation","readme":"# Sample Automation\r\n\r\nThis demonstrates a simple Python script that writes a CSV report.\r\n\r\nRun:\r\n\r\n```bash\r\npython automate.py\r\n```\r\n","files":["automate.py","README.md"]},"__N_SSG":true}
