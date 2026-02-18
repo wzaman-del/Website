@@ -1,0 +1,1 @@
+{"pageProps":{"id":"sample-project","readme":"# Sample Project\n\nThis is a placeholder sample project to show how to add your projects to the portfolio.\n\nDescription: Example Node script that prints \"Hello, World\".\n\nFiles:\n- `app.js` — simple Node script\n\nRun locally:\n\n```bash\nnode app.js\n```\n","files":["README.md","app.js"]},"__N_SSG":true}
